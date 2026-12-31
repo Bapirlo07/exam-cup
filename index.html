@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exam Cup</title>
+<meta name="description" content="A football game for exam revision. Right answers keep the ball, and you take the shots and make the saves.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage" class="home">
+ <canvas id="cv" role="img" aria-label="Football pitch"></canvas>
+ <div id="hud" hidden><button class="ib" id="leave" aria-label="Leave the match"></button><div class="score" id="score" role="status"></div><button class="ib" id="mute" aria-label="Sound"></button></div>
+ <p id="com" role="status"></p><div id="big" aria-hidden="true"></div>
+</div>
+<main id="home">
+ <div class="intro"><div class="wrap"><h1>Exam Cup</h1><button id="snd" aria-label="Sound" aria-pressed="false"></button><p id="sum">Right answers keep the ball. You take the shots and make the saves.</p></div></div>
+ <div id="cups"></div>
+ <div class="wrap foot"><p id="sync">Progress is saved on this device.</p><p>Every answer gives its page in the revision notes.</p></div>
+ <nav class="dock" aria-label="Play"><div class="wrap"><button class="b go" id="go">Next match<small id="nx"></small></button><button class="b" id="pen">Penalties<small>2 minutes</small></button><button class="b" id="tr" hidden>Training<small id="tn"></small></button></div></nav>
+</main>
+<main id="game" hidden><div id="panel"></div><div id="fb"></div></main>
+<dialog id="sheet" aria-labelledby="dt"></dialog>
+<script src="bank.js"></script>
+<script src="scene.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
